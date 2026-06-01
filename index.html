@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>PERIÓDICO</title>
+    <link rel="stylesheet" href="estilos.css">
+    <script src="instrucciones.js"></script>
+</head>
+
+<body>
+<div id="contenedor">
+
+    <header>
+        <h1>MI PERIODICO DIGITAL</h1>
+        <button class="hamburguesa" onclick="toggleMenu()">
+        ☰
+    </button>
+
+    <div id="menu" class="menu-lateral">
+        <button onclick="mostrarSeccion('principal'); cerrarMenu();">INICIO</button>
+        <button onclick="mostrarSeccion('deportes'); cerrarMenu();">DEPORTES⚽</button>
+        <button onclick="mostrarSeccion('musica'); cerrarMenu();">MÚSICA🎵</button>
+        <button onclick="mostrarSeccion('moda'); cerrarMenu();">MODA👗</button>
+        <button onclick="mostrarSeccion('comida'); cerrarMenu();">COMIDA🌮</button>
+        <button onclick="mostrarSeccion('tecnologia'); cerrarMenu();">TECNOLOGÍA🤖</button>
+    </div>
+    <div id="overlay" onclick="cerrarMenu()"></div>
+    </header>
+
+    <main>
+
+        <section id="principal" class="seccion activa">
+            <h1><center>INICIO</center></h1>
+           <div class="card">
+            <h2>LOS PULPOS: LOS GENIOS DEL OCÉANO 🐙</h2>
+            <p> Los pulpos poseen una inteligencia y capacidad de adaptación extraordinarias.. Cuentan con un cerebro complejo,
+                un sistema nervioso distribuido, y son capaces de usar herraminetas (como conchas para esconderse), resolver problemas e incluso
+                aprender observando a otros. </p>
+            <br>
+            <p>Su inteligencia se debe a características evolutivas extraordinarias como:</p>
+            <br>
+            <h5>-Sistema nervioso distribuido:</h5>
+            <p> Tienen unos 500 millones de neuronas. Dos tercios no están en su cerebro central, sino en sus ocho
+                 tentáculos, los cuales pueden "pensar", tocar, saborear y reaccionar de forma independiente.</p>
+            <h5>-Maestros del camuflaje:</h5>
+            <p>Pueden cambiar el color, la textura y la forma de su piel en milisegundos, lo que demuestra una enorme
+                 consciencia de su entorno y control sobre su cuerpo.</p>
+            <h5>-Resolución de problemas y aprendizaje:</h5>
+            <p>Son capaces de abrir frascos desde adentro o afuera, desenroscar tapas, escapar de laberintos
+                 complejos y memorizar rutas.</p>
+
+                 <div class="galeria">
+        <img src="https://cloudfront-us-east-1.images.arcpublishing.com/infobae/PMEC7CBQ7VALZKGZGTYMSZBWOA.jpg" alt="Pulpo 1">
+        <img src="https://www.shutterstock.com/image-photo/octopus-vulgaris-camouflaged-ionian-sea-260nw-2022398681.jpg" alt="Pulpo 2">
+    </div>
+    </div>
+
+    <div class="card">
+                 <h2>DESCUBREN PULPO AZUL DIMINUTO</h2>
+                 <p>Científicos encontraron una nueva especie llamada Microeledone galapagensis, un pulpo azul del
+                     tamaño de una pelota de golf que vive a casi 1,800 metros de profundidad. Su hallazgo sorprendió
+                      porque nunca se había visto uno tan pequeño en esa zona.</p>
+                      <br>
+                      <div class="galeria">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRG3Z8C38J-9Bx_DUIiBiyrHEbCjgz8qIFyZw&s">
+    </div>
+                 </div>
+
+    <div class="card">
+        <h2>El “Kraken” podría haber existido</h2>
+        <p>Un estudio reciente sugiere que hace millones de años existieron pulpos gigantes de hasta 19 metros que
+             eran depredadores en los océanos del Cretácico. Podrían haber competido con reptiles marinos gigantes</p>
+             <br>
+             <div class="galeria">
+        <img src="https://www.clarin.com/2026/05/12/VwHsDvUqx_1256x620__1.jpg">
+    </div>
+    </div>                 
+</section>
+
+        <section id="deportes" class="seccion">
+            <h1>DEPORTES</h1>
+            <div class="card">
+            <h2>Brasil domina a Panamá previo al Mundial</h2>
+            <p>Brasil dominó a Panamá al golearlos 6-2 en el Estadio Maracaná en Río de Janeiro, en un partido
+                 amistoso de preparación rumbo al Mundial 2026. La Canarinha mostró superioridad y contundencia, 
+                 destacando las jugadas y el control del mediocampo, a pesar de los momentos de resistencia mostrados
+                  por el equipo canalero.</p>
+                  <br>
+                  <p> Revivir los momentos más destacados y el dominio de la Canarinha durante el partido:</p>
+                  <iframe
+  width="560"
+  height="315"
+  src="https://www.youtube.com/embed/dQseRLIgaTU"
+  title="Video"
+  frameborder="0"
+  allowfullscreen>
+</iframe>
+                  </div>
+
+                  <div class="card">
+                    <h2>Toluca vs. Tigres: Ángel Correa agrede a Pollo Briseño con golpe en la cara</h2>
+                    <p>Toluca volvió a ganarle una Final a Tigres en menos de seis meses y ahora fue por un título
+                         internacional como la Concacaf Champions Cup 2026 y esta rivalidad continúa tomando adeptos,
+                          pues la celebración se vio empañada por una bronca entre jugadores de los dos equipos, donde Ángel
+                           Correa lanzó una agresión.</p>
+                           <br>
+                           <p>Hasta el momento se desconocen las razones por las cuales comenzó la disputa ya terminado el
+                             partido -más allá de que Guido Pizarro reveló agresiones de aficionados locales a Nahuel Guzmán
+                              pero el ambiente estaba 'caliente' y uno de los que reaccionó fue el campeón mundial con Argentina.</p>
+                             <iframe
+  width="560"
+  height="315"
+  src="https://www.youtube.com/embed/SHFSIIeGqX8"
+  title="Video"
+  frameborder="0"
+  allowfullscreen>
+</iframe> 
+                  </div>
+
+                  <div class="card">
+                    <h2>FIFA anuncia nuevas reglas para el Mundial 2026: VAR mejorado y castigos a la pérdida de tiempo</h2>
+                    <p>La FIFA prepara nuevas reglas arbitrales para el Mundial 2026, con el objetivo de hacer más fluido el juego,
+                         reducir las pérdidas de tiempo y mejorar la relación entre árbitros y futbolistas. Pierluigi Collina,
+                          presidente de la Comisión de Árbitros de la FIFA, explicó las modificaciones que se estrenarán en la Copa
+                           del Mundo que se disputará en Estados Unidos, México y Canadá.</p>
+                           <br>
+                           <p>Entre las principales novedades aparecen una cuenta de cinco segundos para ejecutar saques de banda y
+                             de puerta, un protocolo VAR ampliado, sanciones para jugadores que se tapen la boca en situaciones de
+                              confrontación y medidas más estrictas durante las sustituciones. La intención de la FIFA es minimizar
+                               interrupciones y evitar conductas que afecten el ritmo o la transparencia del partido.</p>
+                               <br>
+                            <div class="galeria">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxrEjpmfX5K1cxnghTyav15LqtlDxb5awFlg&s">
+    </div>   
+                  </div>
+        </section>
+
+        <section id="musica" class="seccion">
+            <h1>MUSICA</h1>
+            <div class="card">
+            <h2>Dua Lipa y Callum Turner se casan en ceremonia íntima en Londres</h2>
+            <p>Felicidades a Dua Lipa y Callum Turner, quienes están oficialmente casados.</p>
+            <br>
+            <p>La estrella del pop británica de 30 años y el actor de Fantastic Beasts, de 36, se casaron en una ceremonia
+                 íntima en el Old Marylebone Town Hall de Londres el domingo (31 de mayo).</p>
+                 <br>
+                 <p>Para la ceremonia, la novia lució un traje-vestido de alta costura de Schiaparelli con falda blanca ajustada,
+                     blazer a juego, sombrero de ala ancha y guantes, reporta Vogue. Turner optó por un clásico traje azul marino
+                      de doble botonadura y corbata.</p>
+                      <div class="galeria">
+        <img src="https://www.billboard.com/wp-content/uploads/2026/05/dual-lipa-callum-turner-2025-met-gala-billboard-1800.jpg">
+    </div>
+            </div>
+
+    <div class="card">
+        <h2>"Junte para la historia": Wisin y De la Ghetto se unen a Los Hitmen en 'La Culpable'</h2>
+        <p>Los Hitmen es uno de esos productores que siempre han estado en el género urbano y han creado algunos de los grandes
+             hits con los que te dejas el aliento en la pista de baile. Y tienen claro que no van a dejar de hacerlo. Llega La
+              Culpable, la nueva colaboración de Los Hitmen con Wisin y De La Ghetto con la que recuperan la esencia pura del 
+              reggaeton clásico que marcó la década de los 2000.</p>
+              <br>
+              <p>El tema tiene esa base directa, pensada para bailar, con un ritmo sencillo, pero que engancha rápido. A esto
+                 se le añaden melodías más trabajadas y una producción más limpia que conecta con cómo suena ahora el género.</p>
+                 <br>
+                 <p>La presencia de Wisin y De La Ghetto refuerza esa idea de traer el reggaeton old school. No solo por lo que representan,
+                     sino por cómo encajan en una canción que juega con ese cruce entre pasado y presente. Sus voces aportan ese punto de identidad
+                      que hace que todo suene más auténtico, sin dar la sensación de estar tirando solo de nostalgia fácil.</p>
+                      <br>
+                     <div class="galeria">
+        <img src="https://images.genius.com/85f75c46d5a1c5cdfd8c1e18f0e84323.1000x1000x1.png">
+    </div>    
+    </div>
+
+    <div class="card">
+        <h2>Shakira invita a sus seguidores a bailar con ella en el show de la final del Mundial 2026</h2>
+        <p> Los seguidores de Shakira podrían bailar junto a ella en el espectáculo de la final de la Copa del Mundo 2026.
+             La colombiana compartió una publicación en sus historias de Instagram en la que expresó su emoción por los videos
+              y publicaciones que han surgido tras el lanzamiento de “Dai Dai”, la canción oficial del torneo.</p>
+              <br>
+              <p>La cantante aseguró que quiere que su show sea un momento especial e inolvidable para todos, por lo que decidió
+                 invitar a la mayor cantidad posible de seguidores a bailar junto a ella. Shakira pidió que le envíen videos y
+                  creaciones inspiradas en el tema, ya que estará muy atenta a lo que hagan sus fans. La artista no dio más detalles
+                   sobre los criterios que tomará en cuenta para elegir a quienes podrían acompañarla en el escenario.</p>
+                   <br>
+                   <div class="galeria">
+        <img src="https://forbes.co/_next/image?url=https%3A%2F%2Fcdn.forbes.co%2F2026%2F05%2FCant-wait-to-show-you-the-entire-song-Dai-dai-Iko-dale-allez-lets-go-Que-ganas-tengo.jpg&w=3840&q=75">
+    </div>    
+    </div>
+        </section>
+
+        <section id="moda" class="seccion">
+            <h1>MODA</h1>
+            <div class="card">
+            <h2>Una nueva cantera de marcas japonesas a descubrir durante la Fashion Week de París</h2>
+            <p>El Tokyo Fashion Award, organizado por el Gobierno Metropolitano de Tokio y la Japan Fashion Week Organization
+                 (JFWO), apoya a los diseñadores de moda con sede en Tokio en el desarrollo de sus negocios y en el fortalecimiento 
+                 de su presencia internacional. Del 24 al 29 de junio de 2026, en París, ocho marcas seleccionadas para las ediciones
+                  de 2025 y 2026 del Tokyo Fashion Award presentarán sus colecciones Primavera/Verano 2027.</p>
+                 
+                  <div class="galeria">
+        <img src="https://r.fashionunited.com/90ttTEoPMKR5YUZ97SoxDLeFBlR69sjxyvaI8A_YwIQ/resize:fill-down:1388:926:0/gravity:ce/quality:70/aHR0cHM6Ly9mYXNoaW9udW5pdGVkLmNvbS9pbWcvdXBsb2FkLzIwMjYvMDUvMjgvYW50aGVtLWYyNi0wNzQtNzV5MGhjZGMtMjAyNi0wNS0yOC5qcGVn">
+    </div>
+            </div>
+
+           <div class="card">
+            <h2>Loewe, nueva sastre oficial de las selecciones de fútbol de España</h2>
+            <p>La histórica casa española ha firmado un acuerdo de patrocinio con la Real Federación Española de Fútbol, por el que vestirá
+                 a las selecciones absolutas nacionales durante los próximos cuatro años.</p>
+
+                 <div class="galeria">
+            <img src="https://r.fashionunited.com/dwzH9lUaNkxUzns1upmN-e0LUM2Ecz-zfDwBi35iBk8/resize:fill-down:1388:926:0/gravity:ce/quality:70/aHR0cHM6Ly9mYXNoaW9udW5pdGVkLmNvbS9pbWcvdXBsb2FkLzIwMjYvMDUvMjYvMS1sb2V3ZS0yMDI2LXNwYW5pc2gtbmF0aW9uYWwtZm9vdGJhbGwtdGVhbS1uaWNvLXdpbGxpYW1zLTEtdGFwZW5xdmUtMjAyNi0wNS0yNi5qcGVn">
+    </div>
+           </div>
+
+    <div class="card">
+        <h2>Kim Kardashian y Kris Jenner convierten la cena familiar en un evento de moda.</h2>
+        <p>Kim y Kris optaron, por supuesto, por apegarse a sus códigos de estilo de siempre. Kim lució un vestido de archivo
+             de Gianfranco Ferre de la colección otoño 2004 , adquirido en My Haute Wardrobe: un vestido color berenjena con corsé
+              incorporado y copas bordadas, con escote pronunciado, mangas de encaje y cuello alto. Como siempre, se ajustaba
+               perfectamente a la figura gracias a su falda de sirena. Lo combinó con gafas de sol extragrandes y tacones de aguja,
+                y lució el cabello recogido en un moño apretado.</p>
+                <br>
+                <p>Mientras tanto, Jenner mantuvo su estilo dulce y nostálgico: lució un vestido abrigo de lana Valentino color
+                     crema con estampado, que le llegaba hasta el muslo y se abrochaba con un gran lazo negro en el cuello. Lo 
+                     combinó con medias de rejilla blancas y zapatos de tacón con puntera negra y crema.</p>
+                     <br>
+<div class="galeria">
+            <img src="https://assets.vogue.com/photos/6a1af38a0d2f6e3fc0004b5b/master/w_1280,c_limit/BGUS_3597328_001.jpg">
+    </div>
+
+    </div>
+        </section>
+
+        <section id="comida" class="seccion">
+            <h1>COMIDA</h1>
+            <div class="card">
+            <h2>Qué comprar en junio en el mercado: llegan las bellas sardinas, asoma el bonito, debutan las brevas y brillan las cerezas</h2>
+            <p>Los productos de huerta de temporada también tienen protagonismo durante este mes, en el que se empiezan a
+                 aligerar las recetas: los tomates piden paso, aunque aún quedan meses para que estén en todo su esplendor.
+                  De momento, apunta Aguilar, hay que conformarse con las variedades raf de Almería y algo de tomate rosa que,
+                   al menos a él, le llega de Navarra y de Huesca. Para acompañar platos de diario, frescos y ligeros, como ensaladas
+                    y gazpachos, hay calabacín, pepino y pimiento. “Y judías verdes, muy buenas, de Almería o de Málaga”, señala el
+                     frutero.</p>
+                     <br>
+                     <p>Las pescaderías empiezan a cubrirse de color plateado: del mar entran nuevas capturas de costera, como la
+                         sardina, el boquerón y otros pescados azules. “Es pescado de cerco, y esto es como una cadena: unos dependen
+                          de otros. La caballa es depredadora de la sardina, y el bonito lo es de la caballa. Son los pescados, junto 
+                          con el boquerón, que pueden disfrutarse durante este mes”, afirma Javier Soto, propietario de la pescadería
+                           Capitán Galerna, en el barrio de Moratalaz (Madrid)</p>
+                    <br>
+
+                   <div class="galeria">
+            <img src="https://imagenes.elpais.com/resizer/v2/5EZ7Y5I57ZDPPMJXGDO43MW6CA.JPG?auth=4845a80cea79d1d7eaec70f6aa5d73033a4c93c9e759a6b7410f9d2f1caf8cf1&width=1200">
+            <img src="https://imagenes.elpais.com/resizer/v2/2CZ5JDKTYVH63H5IR265SWT4NE.JPG?auth=a6fc87695fc19ab82dd3a9f92ae7ca7db485268cc31b5ca80eb148b7b5eb61dd&width=980">
+    </div> 
+            </div>
+
+            <div class="card">
+                <h2>El Gobierno pacta con los productores de maíz “precios justos” para desactivar protestas durante el Mundial</h2>
+                <p>La secretaria de Agricultura, Columba López, detalló que más de 80 empresas formarán parte de los esquemas de
+                     planeación para promover una comercialización ordenada. “En el acuerdo participarán las principales harineras,
+                      comercializadores nixtamalizadores y algunas de las industrias pecuarias que representan más del 80% de la
+                       comercialización formal del maíz blanco”, indicó. Fueron involucrados en el pacto 61.000 productores,
+                        principalmente de los estados de Guanajuato, Michoacán, Sinaloa, Querétaro, Jalisco, Tlaxcala y Campeche.</p>
+                        <br>
+             <div class="galeria">
+            <img src="https://imagenes.elpais.com/resizer/v2/UCCOOKVP4FDU3MR4HEPSS7FMPU.jpg?auth=c42d434e9ebc69cb779fc525fe46ed16e5d6090abaf35d4bb35dd29ea9da6cde&width=980">
+    </div>
+            </div>
+
+            <div class="card">
+                <h2>¿Patatas fritas en blanco y negro? Así influye el color de los envases en cómo percibimos el sabor de los alimentos</h2>
+                <p>Los envases alimentarios desempeñan un papel determinante en las decisiones de compra. Ofrecen información valiosa
+                     —y obligatoria— sobre los productos que contienen, pero también —y sobre todo— lucen elementos llamativos,
+                      fantasía narrativa y mucha publicidad. Esto tiene explicación: un supermercado o una tienda de autoservicio
+                       son espacios muy competitivos donde los productos se disputan la atención, las preferencias, las cuotas de
+                        estómago y el presupuesto de los clientes. Destacar entre la multitud es crucial.</p>
+                        <br>
+                        <p>En ese contexto, el uso del color es importantísimo. No solo porque puede captar la atención desde lejos,
+                             sino también porque ayuda a imaginar los productos. “El cerebro construye asociaciones entre colores y
+                              sabores a través de experiencias repetidas desde la infancia. Esta asociación sirve para predecir qué
+                               sabor tendrá un alimento. En otras palabras, para el cerebro el sabor es inicialmente visual”, explica
+                                la doctora en neurociencia María Jimena Ricatti.</p>
+                                <br>
+                                <div class="galeria">
+            <img src="https://imagenes.elpais.com/resizer/v2/XJQYNV277ZPEJFCGFOLOPKDIYU.jpg?auth=398cf0cdfe99b2fe66d9bfca11de636d47d217531d4bb645489606ac2eaea273&width=1200">
+    </div>
+            </div>
+        </section>
+
+        <section id="tecnologia" class="seccion">
+            <h1>TECNOLOGIA</h1>
+            <div class="card">
+            <h2>“Los robots necesitan ropa”: los humanoides llegan a la pasarela de Seúl</h2>
+            <p>En un desfile de moda con un toque de alta tecnología celebrado en Seúl no se ha visto ni un solo robot
+                 desnudo. En su lugar, parejas de personas y humanoides han desfilado por la pasarela con conjuntos a juego.</p>
+                 <br>
+                 <p>Los diseños, que incluían vestidos de seda y amplios pantalones negros de estética espacial como los que llevaba
+                     la estrella del rock David Bowie en la década de 1970, se han ajustado cuidadosamente a las esqueléticas estructuras
+                      de los robots.</p>
+                      <iframe
+  width="560"
+  height="315"
+  src="https://www.youtube.com/embed/eBxuY7y14O0"
+  title="Video"
+  frameborder="0"
+  allowfullscreen>
+</iframe> 
+        </div>
+
+        <div class="card">
+            <h2>Qué hay que estudiar para que la IA no te sustituya: el consejo del jefe de ciencia de Google DeepMind</h2>
+            <p>En el corazón de la industria tecnológica, en Silicon Valley, hay muchos casos de eso que se conoce como en casa
+                 del herrero, cuchillo de palo. El que probablemente haya dado más que hablar es esa corriente de directivos,
+                  ingenieros o diseñadores que se pasan el día vendiendo las virtudes de las pantallas pero que, a la hora de
+                   la verdad, en muchos casos, educan a sus hijos lejos de ellas. Esta norma no escrita no se cumple con Pushmeet
+                    Kohli (1983, Dehradun, India). Este científico informático, una de las cien personas más importantes en el ámbito
+                     de la IA a nivel mundial según la revista TIME, se pasa el día poniendo a prueba modelos de lenguaje y revisando
+                      que las herramientas a las que dan vida no se salgan de madre.</p>
+                      <br>
+                      <div class="galeria">
+            <img src="https://images.ecestaticos.com/wN0cu_XVDb7kE7hlFTVgZUHkx3I=/11x15:1156x1758/391x521/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F561%2Fb28%2F56e%2F561b2856e22c1e14ac810aab0b734014.jpg">
+    </div>
+        </div>
+
+         <div class="card">
+            <h2>¿Pensabas que Google ya no podía cambiar más por la IA? Sorpresa, solo era el principio</h2>
+            <p>Hace un año Google firmaba el acta de defunción del internet con el que miles de millones de personas habían crecido.
+                 Una forma de navegar y de organizar la información que los californianos habían diseñado y controlado gracias a la
+                  enorme popularidad de su buscador. En su cumbre anual, conocida como el I/O, explicaron que habían preparado una
+                   interfaz de búsqueda que ya no devolvería un puñado de anuncios y de enlaces azules, sino que la experiencia de
+                    buscar en Google (algo tan extendido que dio hasta para acuñar el verbo googlear) sería a partir de entonces algo
+                     muy parecido a hablar con ChatGPT o Gemini.</p>
+                     <br>
+
+                     <div class="galeria">
+            <img src="https://images.ecestaticos.com/to4A_gij2ISgztLelWs9aoktA68=/0x119:2261x1390/972x547/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F128%2F6e1%2F24c%2F1286e124cdab1413535092eb4f395825.jpg">
+    </div>
+         </div>
+        </section>
+    </main>
+    <aside id="info-extra"></aside> 
+    <footer>
+        <center><p> Computadora 33 del laboratorio A</p></center>
+    </footer>
+</div>
+</body>
+</html>
